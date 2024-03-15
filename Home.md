@@ -29,6 +29,6 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
 ## Proposed Solution 
 
 ## Milestones 
-| Week         | Haley | Roza | Vir | Pranati |
-| ------------ | ----- | ---- | --- | ------- | 
-| 1: 3/11-15. * doc due 3/15  | * Finish design doc * Meet w/ Dr. Stuart * work on implementation slides 
+| Week         | Haley             | Roza              | Vir          | Pranati           |
+| ------------ | ------------------| ----------------- | ------------ | ----------------- | 
+| 1: 3/11-15.  | Finish design doc | Finish design doc | intro slides | milestones slides |
