@@ -34,13 +34,11 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
 | 1: 3/11-15   | Finish design doc | Finish design doc | intro slides | milestones slides|
 | 2: 3/18-22   | Download SRA files| Download SRA files|Download SRA files|Download SRA files|
 | 3: 3/25-29   | work on progress pres| work on progress pres| work on progress pres| work on progress pres|
-| 4: 4/1-5.    |                   |.                  |              |                  |
+| 4: 4/1-5.    |                   |                  |              |                  |
 |5: 4/8-12.    | work on progress pres| work on progress pres| work on progress pres| work on progress pres|
 |6:  4/15-19.  | Make sure everything runs properly| Make sure everything runs properly|   |      |
 |7: 4/22-26    |Final presentations| Final presentations| Final presentations| Final presentations|
-| ------------ | ------------------| ----------------- | ------------ | ---------------- | 
-|8: 4/29-5/3.  | Turn it in.       | Turn it in.       |Turn it in.   | Turn it in.      |
-| ------------ | ------------------| ----------------- | ------------ | ---------------- |
+|8: 4/29-5/3.  | Turn it in!       | Turn it in!       |Turn it in!   | Turn it in!      |
 
 
 
