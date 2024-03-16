@@ -65,7 +65,8 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
      * Visualization of mitogenome using __proksee.ca__
      * Other analysis or visualization
 
-![](C:\Users\rozag\Downloads\Mitogenome (5).png)
+![Mitogenome (5)](https://github.com/rozgaw/MitogenomeAssemblyPipeline/assets/160544471/d0d64bf1-7ed8-4945-a739-f7d0f746ffe7)
+
 
 ## Milestones 
 | Week         | Haley             | Roza              | Vir          | Pranati          |
