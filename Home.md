@@ -34,41 +34,38 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
 ### Steps
 1. Download SRA FASTQ files
 2. Evaluate read quality using __FastQC__
-* * Input: Raw sequencing data: FASTQ files
-* * Output: Summary graphs and tables to help assess read quality
+     * Input: Raw sequencing data: FASTQ files
+     * Output: Summary graphs and tables to help assess read quality
 3. Assemble the mitochondrial genome using __SMART2__
-* * Inputs:
-* * * Sample Name
-* * * Seed gene file, FASTA format
-* * * Illumina DNA-Seq reads, paired-end FASTQ format
-* * Outputs:
-* * * Consensus sequences FASTA file (assembled mitogenome)
-* * * Annotation
-* * * Compressed tar archive: images and plots of assemblies graphs, clusters, and annotation
-* * * Report file
+     * Inputs:
+          * Sample Name
+          * Seed gene file, FASTA format
+          * Illumina DNA-Seq reads, paired-end FASTQ format
+     * Outputs:
+          * Consensus sequences FASTA file (assembled mitogenome)
+          * Annotation
+          * Compressed tar archive: images and plots of assemblies graphs, clusters, and annotation
+          * Report file
 4. Run alignment of raw FASTQ files with the assembled mitogenome from SMART2 (FASTA) using __Bowtie2__
-* * Raw illumina reads first trimmed using __fastp__ to remove sequencing adaptors
-* * Inputs:
-* * * Mitogenome FASTA as reference genome
-* * * Raw FASTQ files to be aligned
-* * Outputs: SAM file of alignments
-* * Reads filtered to include only reads that aligned to the mitogenome - only those reads  will be used for the following steps
+     * Raw illumina reads first trimmed using __fastp__ to remove sequencing adaptors
+     * Inputs:
+          * Mitogenome FASTA as reference genome
+          * Raw FASTQ files to be aligned
+     * Outputs: SAM file of alignments
+     * Reads filtered to include only reads that aligned to the mitogenome - only those reads  will be used for the following steps
 5. Run reassembly of mitogenome using __SEQUENCHER__ application by GeneCodes Corp
-* * Input: Filtered reads (FASTQ)
-* * Output: Assembled mitogenome (FASTA)
+     * Input: Filtered reads (FASTQ)
+     * Output: Assembled mitogenome (FASTA)
 6. Annotate the genes of the assembled mitogenome using __MitoFish__
-* * Input: Assembled mitogenome (FASTA)
-* * Outputs:
-* * * Coordinate-adjusted sequence file
-* * * Annotation results file
-* * * Annotation-results image file
-* * * Log file
+     * Input: Assembled mitogenome (FASTA)
+     * Outputs:
+          * Coordinate-adjusted sequence file
+          * Annotation results file
+          * Annotation-results image file
+          * Log file
 7. Time permitting: Further analysis and outputs
-* * Visualization of mitogenome using proksee.ca
-* * Other analysis or visualization
-
-
-
+     * Visualization of mitogenome using proksee.ca
+     * Other analysis or visualization
 
 
 ## Milestones 
