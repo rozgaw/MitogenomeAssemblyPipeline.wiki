@@ -1,5 +1,6 @@
 # Mitogenome Assembly Pipeline Design Document
 Haley Atkins, Roza Gawin, Pranati Sukh, Vir Trivedi
+
 Last Updated: 03/15/2024
 
 ## Overview 
@@ -25,7 +26,7 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
 * Non-Goals:
      * Don’t need to assemble multiple mitogenomes (will use data from the paper provided)
      * Don't need to build phylogenetic tree
-     * Don’t need to create mitogenome database for eDNA studies, just generate mitogenome assembly and annotation in a structure that can * * * easily be added to a database
+     * Don’t need to create mitogenome database for eDNA studies, just generate mitogenome assembly and annotation in a structure that can easily be added to a database
      * Don’t need to generate mitogenome map or visualization, but can if time permits
 
 ## Proposed Solution 
