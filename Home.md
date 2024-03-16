@@ -19,16 +19,14 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
 
 ## Goals
 * Goals: 
-* * Develop a tutorial to conduct mitogenome assembly from Illumina reads and annotate the assembled mitogenome.
-* * Make pipeline easily modifiable for other fish species
-* * Make pipeline instructions clear for easy reproducibility and modifications
+     * Develop a tutorial to conduct mitogenome assembly from Illumina reads and annotate the assembled mitogenome.
+     * Make pipeline easily modifiable for other fish species
+     * Make pipeline instructions clear for easy reproducibility and modifications
 * Non-Goals:
-* * Don’t need to assemble multiple mitogenomes (will use data from the paper provided)
-* * Don't need to build phylogenetic tree
-* * Don’t need to create mitogenome database for eDNA studies, just generate mitogenome assembly and annotation in a structure that can * * * easily be added to a database
-* * Don’t need to generate mitogenome map or visualization, but can if time permits
-
-
+     * Don’t need to assemble multiple mitogenomes (will use data from the paper provided)
+     * Don't need to build phylogenetic tree
+     * Don’t need to create mitogenome database for eDNA studies, just generate mitogenome assembly and annotation in a structure that can * * * easily be added to a database
+     * Don’t need to generate mitogenome map or visualization, but can if time permits
 
 ## Proposed Solution 
 ### Steps
@@ -64,9 +62,10 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
           * Annotation-results image file
           * Log file
 7. Time permitting: Further analysis and outputs
-     * Visualization of mitogenome using proksee.ca
+     * Visualization of mitogenome using __proksee.ca__
      * Other analysis or visualization
 
+![](C:\Users\rozag\Downloads\Mitogenome (5).png)
 
 ## Milestones 
 | Week         | Haley             | Roza              | Vir          | Pranati          |
