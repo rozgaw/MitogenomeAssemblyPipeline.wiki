@@ -1,4 +1,7 @@
-# Design Doc 
+# Mitogenome Assembly Pipeline Design Document
+Haley Atkins, Roza Gawin, Pranati Sukh, Vir Trivedi
+Last Updated: 03/15/2024
+
 ## Overview 
 Mitochondrial genes serve as fundamental genetic markers, important for their distinct characteristics such as maternal inheritance and minimal recombination, which offer unparalleled insights into population genetic variation and structure. These genes, found within the mitogenome, are subject to selective pressures due to their viral roles in respiration and energy production, constrained by the co-evolution of nuclear and mitochondrial genes. The circular nature of the mitochondrial genome, coupled with its rapid evolution and easy amplification, makes it a preferred marker for taxonomic systematics and phylogenetic analyses. Complete mitogenomic sequences are thought to have better phylogenetic accuracy and reliability compared to individual genes or gene subsets. Across animal species, mitochondrial DNA (mtDNA) contains essential protein-coding rRNA and tRNA genes, alongside limited non-coding regions, characterized by maternal transmission, absence of recombination, and an elevated mutation rate relative to nuclear DNA. These properties make mtDNA an invaluable tool for reconstructing phylogenetic histories, allowing us to trace individual lineages and facilitate comparisons within populations and across distantly related species. 
 
@@ -12,7 +15,8 @@ Shew J., & Lema, S. (2022). Mitochondrial genome of the jack silverside, _Atheri
 
 National Oceanic and Atmospheric Administration (NOAA). (n.d.). eDNA (Environmental DNA). [https://oceanexplorer.noaa.gov/technology/edna/edna.html](https://oceanexplorer.noaa.gov/technology/edna/edna.html)
 ## Context 
-Mitochondrial genomes are integral to understanding biological diversity and evolution. By studying mitochondrial genomes more extensively, we can obtain valuable insights into various biological processes. In the context of our project, there are studies that have assembled mitogenomes, but there is no general method for assembly that works for any fish species. To remedy this issue, this pipeline will create a subset of reads from SRA fastq files to only include those in the mitochondrial genome for mitogenome assembly. Once the mitogenome is assembled, the genes are also annotated. Therefore, the complete mitochondrial genome can be used for biodiversity assessments in different ecosystems. Such data can provide insight into evolutionary relationships and history and can be used for further analysis of building phylogenetic trees as well as other downstream applications.
+Mitochondrial genomes are integral to understanding biological diversity and evolution. By studying mitochondrial genomes more extensively, we can obtain valuable insights into various biological processes. In the context of our project, there are studies that have assembled mitogenomes, but there is no general method for assembly that works for any fish species. To remedy this issue, this pipeline will create a subset of reads from SRA FASTQ files to only include those in the mitochondrial genome for mitogenome assembly. Once the mitogenome is assembled, the genes are also annotated. Therefore, the complete mitochondrial genome can be used for biodiversity assessments in different ecosystems. Such data can provide insight into evolutionary relationships and history and can be used for further analysis of building phylogenetic trees as well as other applications such as serving as references for eDNA studies.
+
 ## Goals
 * Goals: 
 * * Develop a tutorial to conduct mitogenome assembly from Illumina reads and annotate the assembled mitogenome.
