@@ -74,6 +74,7 @@ Mitochondrial genomes are integral to understanding biological diversity and evo
 7. Time permitting: Further analysis and outputs
      * Visualization of mitogenome using __proksee.ca__
      * Other analysis or visualization
+
 Workflow visualization from Shew and Lema (2022)
 ![Mitogenome (6)](https://github.com/rozgaw/MitogenomeAssemblyPipeline/assets/160544471/9563c3f7-e39a-4aaa-aded-7f1967922bef)
 
