@@ -3,7 +3,7 @@ Haley Atkins, Roza Gawin, Pranati Sukh, Vir Trivedi
 
 Last Updated: 03/15/2024
 
-**This wiki shows the initial design and proposed implementation. For the current solutions and pipeline, refer to the README file.**
+* **This wiki shows the initial design and proposed implementation. For the current solutions and pipeline, refer to the README file.**
 
 ## Overview 
 Mitochondrial genes serve as fundamental genetic markers, important for their distinct characteristics such as maternal inheritance and minimal recombination, which offer unparalleled insights into population genetic variation and structure. These genes, found within the mitogenome, are subject to selective pressures due to their viral roles in respiration and energy production, constrained by the co-evolution of nuclear and mitochondrial genes. The circular nature of the mitochondrial genome, coupled with its rapid evolution and easy amplification, makes it a preferred marker for taxonomic systematics and phylogenetic analyses. Complete mitogenomic sequences are thought to have better phylogenetic accuracy and reliability compared to individual genes or gene subsets. Across animal species, mitochondrial DNA (mtDNA) contains essential protein-coding rRNA and tRNA genes, alongside limited non-coding regions, characterized by maternal transmission, absence of recombination, and an elevated mutation rate relative to nuclear DNA. These properties make mtDNA an invaluable tool for reconstructing phylogenetic histories, allowing us to trace individual lineages and facilitate comparisons within populations and across distantly related species.
